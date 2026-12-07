@@ -310,7 +310,13 @@ const ANIME_COMPLETADOS = [
       animacion: 8, trama: 6, historia: 7, fanService: 3,
       fantasia: 10, perSec: 6, actualHappiness: 5, aprendizaje: 6, final: 6
 	}
-   }
+   },
+  {
+    nombre: "Yamada-kun and the Seven Witches",
+    imagen: "images/yamada-kun-and-the-seven-witches.jpg",
+    nota: null,
+    subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
+  }
 ];
 
 
@@ -339,7 +345,6 @@ const ANIME_PLANEADOS = [
   { nombre: "Just Because!", imagen: "images/just-because.png", prioridad: false, etiqueta: "" },
   { nombre: "Komi Can't Communicate", imagen: "images/komi-can-t-communicate.avif", prioridad: false, etiqueta: "" },
   { nombre: "Our Dating Story: The Experienced You and the Inexperienced Me", imagen: "images/our-dating-story-the-experienced-you-and-the-inexperienced-me.jpg", prioridad: false, etiqueta: "" },
-  { nombre: "Yamada-kun and the Seven Witches", imagen: "images/yamada-kun-and-the-seven-witches.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Masamune-kun's Revenge", imagen: "images/masamune-kun-s-revenge.webp", prioridad: false, etiqueta: "" },
   { nombre: "A Galaxy Next Door", imagen: "images/a-galaxy-next-door.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Kubo Won't Let Me Be Invisible", imagen: "images/kubo-won-t-let-me-be-invisible.jpg", prioridad: false, etiqueta: "" },
@@ -383,7 +388,6 @@ const ANIME_PLANEADOS = [
   { nombre: "Blue Spring Ride", imagen: "images/blue.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Love, Chunibyo & Other Delusions!", imagen: "images/chunibyo.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Umamusume: Pretty Derby", imagen: "images/umamusume.jpg", prioridad: false, etiqueta: "" },
-  { nombre: "Smoking Behind the Supermarket with You", imagen: "images/smoking.jpg", prioridad: false, etiqueta: "" },
   { nombre: "From Me To You", imagen: "images/me.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Love Unseen Beneath the Clear Night Sky", imagen: "images/unseen.jpg", prioridad: false, etiqueta: "" },
   { nombre: "A Sign of Affection", imagen: "images/afection.webp", prioridad: false, etiqueta: "" },
@@ -440,43 +444,29 @@ const ANIME_PLANEADOS = [
    el nombre EXACTAMENTE igual que en esas listas.
 ------------------------------------------------------------ */
 const CALENDARIO = {
-  "2026-11-26": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 4 },
-    { anime: "The Ramparts Of Ice", episodio: 24 }
+  "2026-12-07": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 2 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 3 }
   ],
-  "2026-11-27": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 5 }
+  "2026-12-08": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 4 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 5 }
   ],
-  "2026-11-28": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 6 }
-  ],
-  "2026-11-29": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 7 }
-  ],
-  "2026-11-30": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 8 }
-  ],
-  "2026-12-01": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 9 }
-  ],
-  "2026-12-02": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 10 }
-  ],
-  "2026-12-03": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 11 },
-    { anime: "The Ramparts Of Ice", episodio: 25 }
-  ],
-  "2026-12-04": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 12 }
-  ],
-  "2026-12-05": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 13 }
-  ],
-  "2026-12-06": [
-    { anime: "Yamada-kun and the Seven Witches", episodio: 14 }
+  "2026-12-09": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 6 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 7 }
   ],
   "2026-12-10": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 8 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 9 },
     { anime: "The Ramparts Of Ice", episodio: 26 }
+  ],
+  "2026-12-11": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 10 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 11 }
+  ],
+  "2026-12-12": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 12 }
   ],
   "2026-12-17": [
     { anime: "The Ramparts Of Ice", episodio: 27 }
