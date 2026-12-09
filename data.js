@@ -444,28 +444,26 @@ const ANIME_PLANEADOS = [
    el nombre EXACTAMENTE igual que en esas listas.
 ------------------------------------------------------------ */
 const CALENDARIO = {
-  "2026-12-07": [
+  "2026-12-09": [
     { anime: "Smoking Behind the Supermarket with You", episodio: 2 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 3 }
-  ],
-  "2026-12-08": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 3 },
     { anime: "Smoking Behind the Supermarket with You", episodio: 4 },
     { anime: "Smoking Behind the Supermarket with You", episodio: 5 }
   ],
-  "2026-12-09": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 6 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 7 }
-  ],
   "2026-12-10": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 8 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 9 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 6 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 7 },
     { anime: "The Ramparts Of Ice", episodio: 26 }
   ],
   "2026-12-11": [
+    { anime: "Smoking Behind the Supermarket with You", episodio: 8 },
+    { anime: "Smoking Behind the Supermarket with You", episodio: 9 }
+  ],
+  "2026-12-12": [
     { anime: "Smoking Behind the Supermarket with You", episodio: 10 },
     { anime: "Smoking Behind the Supermarket with You", episodio: 11 }
   ],
-  "2026-12-12": [
+  "2026-12-13": [
     { anime: "Smoking Behind the Supermarket with You", episodio: 12 }
   ],
   "2026-12-17": [
