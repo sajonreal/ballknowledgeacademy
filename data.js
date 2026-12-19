@@ -317,6 +317,13 @@ const ANIME_COMPLETADOS = [
     nota: null,
     subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
   }
+,
+  {
+    nombre: "Smoking Behind the Supermarket with You",
+    imagen: "images/smoking-behind-the-supermarket-with-you.jpg",
+    nota: null,
+    subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
+  }
 ];
 
 
