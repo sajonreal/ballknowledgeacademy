@@ -319,8 +319,14 @@ const ANIME_COMPLETADOS = [
   }
 ,
   {
+    nombre: "The Ramparts Of Ice",
+    imagen: "images/the-ramparts-of-ice.jpg",
+    nota: null,
+    subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
+  },
+  {
     nombre: "Smoking Behind the Supermarket with You",
-    imagen: "images/smoking-behind-the-supermarket-with-you.jpg",
+    imagen: "images/smoking.jpg",
     nota: null,
     subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
   }
@@ -343,8 +349,7 @@ const ANIME_PLANEADOS = [
   { nombre: "Josee, the Tiger and the Fish", imagen: "images/josee-the-tiger-and-the-fish.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Orange", imagen: "images/orange.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Golden Time", imagen: "images/golden-time.jpg", prioridad: false, etiqueta: "" },
-  { nombre: "The Ramparts Of Ice", imagen: "images/the-ramparts-of-ice.jpg", prioridad: false, etiqueta: "" },
-  { nombre: "Blue Box", imagen: "images/blue-box.jpg", prioridad: true, etiqueta: "" },
+    { nombre: "Blue Box", imagen: "images/blue-box.jpg", prioridad: true, etiqueta: "" },
   { nombre: "More Than a Married Couple, But Not Lovers", imagen: "images/more-than-a-married-couple-but-not-lovers.jpg", prioridad: true, etiqueta: "" },
   { nombre: "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You", imagen: "images/the-100-girlfriends-who-really-really-really-really-really-love-you.webp", prioridad: false, etiqueta: "" },
   { nombre: "Oregairu", imagen: "images/oregairu.webp", prioridad: false, etiqueta: "" },
@@ -451,32 +456,23 @@ const ANIME_PLANEADOS = [
    el nombre EXACTAMENTE igual que en esas listas.
 ------------------------------------------------------------ */
 const CALENDARIO = {
-  "2026-12-09": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 2 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 3 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 4 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 5 }
+  "2026-12-26": [
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 5 },
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 6 }
   ],
-  "2026-12-10": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 6 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 7 },
-    { anime: "The Ramparts Of Ice", episodio: 26 }
+  "2026-12-27": [
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 7 },
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 8 }
   ],
-  "2026-12-11": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 8 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 9 }
+  "2026-12-28": [
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 9 },
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 10 }
   ],
-  "2026-12-12": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 10 },
-    { anime: "Smoking Behind the Supermarket with You", episodio: 11 }
-  ],
-  "2026-12-13": [
-    { anime: "Smoking Behind the Supermarket with You", episodio: 12 }
-  ],
-  "2026-12-17": [
-    { anime: "The Ramparts Of Ice", episodio: 27 }
+  "2026-12-29": [
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 11 },
+    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 12 }
   ]
-};
+};;
 
 
 /* ------------------------------------------------------------
