@@ -329,6 +329,12 @@ const ANIME_COMPLETADOS = [
     imagen: "images/smoking.jpg",
     nota: null,
     subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
+  },
+  {
+    nombre: "Our Dating Story: The Experienced You and the Inexperienced Me",
+    imagen: "images/our-dating-story-the-experienced-you-and-the-inexperienced-me.jpg",
+    nota: null,
+    subnotas: { opEd: null, queso: null, personalidadQueso: null, cocina: null, prota: null, animacion: null, trama: null, historia: null, fanService: null, fantasia: null, perSec: null, aprendizaje: null, actualHappiness: null, final: null }
   }
 ];
 
@@ -356,7 +362,6 @@ const ANIME_PLANEADOS = [
   { nombre: "Fruits Basket", imagen: "images/fruits-basket.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Just Because!", imagen: "images/just-because.png", prioridad: false, etiqueta: "" },
   { nombre: "Komi Can't Communicate", imagen: "images/komi-can-t-communicate.avif", prioridad: false, etiqueta: "" },
-  { nombre: "Our Dating Story: The Experienced You and the Inexperienced Me", imagen: "images/our-dating-story-the-experienced-you-and-the-inexperienced-me.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Masamune-kun's Revenge", imagen: "images/masamune-kun-s-revenge.webp", prioridad: false, etiqueta: "" },
   { nombre: "A Galaxy Next Door", imagen: "images/a-galaxy-next-door.jpg", prioridad: false, etiqueta: "" },
   { nombre: "Kubo Won't Let Me Be Invisible", imagen: "images/kubo-won-t-let-me-be-invisible.jpg", prioridad: false, etiqueta: "" },
