@@ -456,21 +456,69 @@ const ANIME_PLANEADOS = [
    el nombre EXACTAMENTE igual que en esas listas.
 ------------------------------------------------------------ */
 const CALENDARIO = {
-  "2026-12-26": [
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 5 },
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 6 }
+  "2027-01-01": [
+    { anime: "The Duke of Death and His Maid", episodio: 5 },
+    { anime: "The Duke of Death and His Maid", episodio: 6 }
   ],
-  "2026-12-27": [
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 7 },
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 8 }
+  "2027-01-02": [
+    { anime: "The Duke of Death and His Maid", episodio: 7 },
+    { anime: "The Duke of Death and His Maid", episodio: 8 }
   ],
-  "2026-12-28": [
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 9 },
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 10 }
+  "2027-01-03": [
+    { anime: "The Duke of Death and His Maid", episodio: 9 },
+    { anime: "The Duke of Death and His Maid", episodio: 10 }
   ],
-  "2026-12-29": [
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 11 },
-    { anime: "Our Dating Story: The Experienced You and the Inexperienced Me", episodio: 12 }
+  "2027-01-04": [
+    { anime: "The Duke of Death and His Maid", episodio: 11 },
+    { anime: "The Duke of Death and His Maid", episodio: 12 }
+  ],
+  "2027-01-05": [
+    { anime: "The Duke of Death and His Maid", episodio: 13 },
+    { anime: "The Duke of Death and His Maid", episodio: 14 }
+  ],
+  "2027-01-06": [
+    { anime: "The Duke of Death and His Maid", episodio: 15 },
+    { anime: "The Duke of Death and His Maid", episodio: 16 }
+  ],
+  "2027-01-07": [
+    { anime: "The Duke of Death and His Maid", episodio: 17 },
+    { anime: "The Duke of Death and His Maid", episodio: 18 }
+  ],
+  "2027-01-08": [
+    { anime: "The Duke of Death and His Maid", episodio: 19 },
+    { anime: "The Duke of Death and His Maid", episodio: 20 }
+  ],
+  "2027-01-09": [
+    { anime: "The Duke of Death and His Maid", episodio: 21 },
+    { anime: "The Duke of Death and His Maid", episodio: 22 }
+  ],
+  "2027-01-10": [
+    { anime: "The Duke of Death and His Maid", episodio: 23 },
+    { anime: "The Duke of Death and His Maid", episodio: 24 }
+  ],
+  "2027-01-11": [
+    { anime: "The Duke of Death and His Maid", episodio: 25 },
+    { anime: "The Duke of Death and His Maid", episodio: 26 }
+  ],
+  "2027-01-12": [
+    { anime: "The Duke of Death and His Maid", episodio: 27 },
+    { anime: "The Duke of Death and His Maid", episodio: 28 }
+  ],
+  "2027-01-13": [
+    { anime: "The Duke of Death and His Maid", episodio: 29 },
+    { anime: "The Duke of Death and His Maid", episodio: 30 }
+  ],
+  "2027-01-14": [
+    { anime: "The Duke of Death and His Maid", episodio: 31 },
+    { anime: "The Duke of Death and His Maid", episodio: 32 }
+  ],
+  "2027-01-15": [
+    { anime: "The Duke of Death and His Maid", episodio: 33 },
+    { anime: "The Duke of Death and His Maid", episodio: 34 }
+  ],
+  "2027-01-16": [
+    { anime: "The Duke of Death and His Maid", episodio: 35 },
+    { anime: "The Duke of Death and His Maid", episodio: 36 }
   ]
 };;
 
